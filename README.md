@@ -82,6 +82,28 @@ Limitations:
 
 In conclusion, my chart shows moderate level of activity time to have the highest average mood rating but due to the small sample size and same median value across all categories, my hypothesis was not supported.
 
+### Question 3
+
+Is there a relationship between hours of sleep and weight?
+
+My hypothesis for this question was that there would be a weak but positive relationship between the hours of sleep I obtained and my weight. In the end, I found no clear pattern between sleep duration and weight. The Pearson correlation of 0.12 implied a positive but weak linear relationship.
+
+Scatter Plot:
+
+<img width="640" height="480" alt="Figure_3" src="https://github.com/user-attachments/assets/428afeae-f9cc-4905-b56d-93f4d06d94ff" />
+
+Limitations:
+
+* The Pearson correlation coefficient of 0.14 indicates a very weak positive linear relationship between sleep duration and weight.
+* Other features in my data and out of it will have impacted weight. Therefore making the relationship hard to monitor due to uncontrolled environment.
+* Small sample (34 entries)
+* Human error
+
+I don't have much to say here as it is rather unsurprising. I feel that my limitations, especially the uncontrolled environment made it hard to find out if sleep duration had any significant impact on weight.
+
+In conclusion, sleep duration alone is not a strong indicator of daily body weight. I will say my hypothesis was technically correct.
+
+
 
 
 
