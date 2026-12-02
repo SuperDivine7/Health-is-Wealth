@@ -7,6 +7,13 @@ import pandas as pd
 import matplotlib.pyplot as plt
 from analysis import load_data, group_avg, sp_corr, plot_scatter
 
+# Imports for input
+
+import csv
+from datetime import datetime
+from tkinter import messagebox
+from load_data import import_csv
+
 # Load data
 df = load_data()
 
@@ -109,6 +116,39 @@ def filter_data():
         results.insert(tk.END, "No matching records found.")
     else:
         results.insert(tk.END, filtered.to_string(index=False))
+
+def add_record():
+    input_window = tk.Toplevel(root)
+    input_window.title("Add New Record")
+    input_window.geometry("400x550")
+    input_window.configure(bg=BG)
+
+    tk.Label(
+        input_window,
+        text="Add Daily Record",
+        font=("Segoe UI", 18, "bold"),
+        bg=BG,
+        fg=HEADING
+    ).pack(pady=15)
+
+    fields = [
+        "date", "time", "calories", "weight",
+        "sleep_hrs", "activity_mins", "mood", "screen_time"
+    ]
+
+    entries = {}
+
+    for field in fields:
+        tk.Label(input_window, text=field,
+                 bg=BG, fg=TEXT).pack()
+
+        entry = tk.Entry(input_window)
+        entry.pack(pady=3)
+
+        entries[field] = entry
+
+    entries["date"].insert(0, datetime.now().strftime("%Y-%m-%d"))
+    entries["time"].insert(0, datetime.now().strftime("%H:%M"))
 
 # Available numerical features
 features = [
@@ -232,6 +272,18 @@ filter_button = tk.Button(
 )
 
 filter_button.grid(row=1, column=2, padx=5, pady=5)
+
+add_button = tk.Button(
+    button_frame,
+    text="Add New Record", command=add_record,
+    bg=PINK,
+    fg=TEXT,
+    font=("Segoe UI", 11, "bold"),
+    relief="flat",
+    width=22
+)
+
+add_button.grid(row=2, column=0, columnspan=3, pady=5)
 
 # Results Box
 
