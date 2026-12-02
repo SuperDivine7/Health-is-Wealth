@@ -28,7 +28,23 @@ Is there a relationship between hours of sleep and weight?
 |Mood | Int | Measured on a scale of 1 to 5, where 1 = Very bad, 3 = Neutral and 5 = Very good |
 |Screen Time | Float | Measured in hours |
 
-## Analysis
+## Data Collection 
+
+Here are some pictures of me collecting my data:
+
+
+#### Reflections
+
+I chose personal health stats for this project because I thought it would always be accessible for me to measure and reliable. I did encounter difficulties along the way. Such as:
+
+* Missing data and outliers often occurred on days where I did not follow my typical routine.
+* I wasn't able to accurately calculate the calories of meals I consumed that were not made by me.
+* I wasn't always able to collect data at the same time/hour everyday.
+* Some features I picked out were quite arbitrary in hindight.
+
+Things like this make my end result imperfect though the utmost effort was put into maintaining the standards I did have to deal with.
+
+## Analysis & Visualisation
 
 ### Answering my questions
 
@@ -103,7 +119,14 @@ I don't have much to say here as it is rather unsurprising. I feel that my limit
 
 In conclusion, sleep duration alone is not a strong indicator of daily body weight. I will say my hypothesis was technically correct.
 
+## Interface
 
+I used Tkinter to create a functional interface for my data. 
+
+
+<img width="1895" height="893" alt="Screenshot 2026-12-02 203601" src="https://github.com/user-attachments/assets/66064f2f-44f5-4de8-b17d-18d650aee8e3" />
+<img width="1691" height="855" alt="Screenshot 2026-12-02 203511" src="https://github.com/user-attachments/assets/77b533eb-6d16-48b2-afad-95c9db4179d4" />
+<img width="1910" height="971" alt="Screenshot 2026-12-02 203237" src="https://github.com/user-attachments/assets/682e407f-79ac-47e3-94f8-9474a80bbd2c" />
 
 
 
