@@ -32,11 +32,11 @@ Is there a relationship between hours of sleep and weight?
 
 Here are some pictures of me collecting my data:
 
-<img width="1284" height="2321" alt="IMG_6460" src="https://github.com/user-attachments/assets/b7e99dfc-52b4-4803-8526-153569abe812" />
-<img width="3023" height="3932" alt="IMG_6866" src="https://github.com/user-attachments/assets/30522f2f-3abb-4d78-939b-66c706467dcc" />
-<img width="1284" height="1388" alt="IMG_6864" src="https://github.com/user-attachments/assets/f984e92d-b46c-4510-915d-0147449e821a" />
-<img width="3024" height="4032" alt="IMG_6824" src="https://github.com/user-attachments/assets/374252b4-ea2e-4c79-a21a-7690bdb6f65b" />
-<img width="642" height="1389" alt="20261202_220243062_iOS" src="https://github.com/user-attachments/assets/f52cc027-4a58-4456-afea-4904cb2e8cb0" />
+<img width="200" alt="IMG_6460" src="https://github.com/user-attachments/assets/b7e99dfc-52b4-4803-8526-153569abe812" />
+<img width="200" alt="IMG_6866" src="https://github.com/user-attachments/assets/30522f2f-3abb-4d78-939b-66c706467dcc" />
+<img width="200" alt="IMG_6864" src="https://github.com/user-attachments/assets/f984e92d-b46c-4510-915d-0147449e821a" />
+<img width="200" alt="IMG_6824" src="https://github.com/user-attachments/assets/374252b4-ea2e-4c79-a21a-7690bdb6f65b" />
+<img width="200" alt="20261202_220243062_iOS" src="https://github.com/user-attachments/assets/f52cc027-4a58-4456-afea-4904cb2e8cb0" />
 
 
 
