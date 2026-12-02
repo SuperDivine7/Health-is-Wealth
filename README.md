@@ -32,7 +32,8 @@ Is there a relationship between hours of sleep and weight?
 
 ### Answering my questions
 
-After collecting my data the first question I have prepared to answer is:
+#### Question 1
+
 How does my mood affect my caloric intake?
 
 Using pandas and matplotlib, I sought out different ways of my data. I created a graph for each of my questions.
@@ -48,7 +49,7 @@ As you can see in the data, the former is shown to actually be the case. However
 
 <img width="711" height="246" alt="Screenshot 2026-12-02 044857" src="https://github.com/user-attachments/assets/b2cc024c-97dc-46fe-a274-355aafb3f13e" />
 
-This shows that there was quite a weak correlation of -0.31 between mood and caloric consumption. The high standard deviation for 4 shows a lack of consistency with inputs.
+This output shows that there was quite a negative weak correlation of -0.31 between mood and caloric consumption. The high standard deviation for 4 shows a lack of variability with inputs. On average, I consumed approximately 689 more calories when my mood was rated 1 compared to when it was rated 3.
 
 I found quite a few limitations with this data:
 
@@ -57,6 +58,44 @@ I found quite a few limitations with this data:
 * Human error when collecting data.
 
 Overall, the concluding implication is that I do consume more calories when I am in a lower mood, confirming my hypothesis. The limitations explained make me unable draw trustworthy conclusions about the relationship between mood and calories.
+
+#### Question 2
+
+Does my mood change based on activity level?
+
+Originally, I thought that my mood might be higher on the days where I had a higher rate of activity. However, after reflecting upon the data, I am not surprised that this is not the case. Instead, I find it interesting that a moderate level of activity (30-60 mins) resulted in a higher mood of 3.33 than the high level of activity (60+mins) which resulted in a average mood rating of 2.76. My median mood entry was 3 and it is clear that mood has no strong positive relationship with activity. With a correlation coefficient of -0.30 my results imply that there might actually be a negative relationship. This suggests my mood lowers with increased activity.
+
+<img width="598" height="164" alt="Screenshot 2026-12-02 154021" src="https://github.com/user-attachments/assets/85e4045c-9e9f-4825-85f4-800ea1070f72" />
+
+Bar Chart:
+
+<img width="640" height="480" alt="Figure_2" src="https://github.com/user-attachments/assets/46aa986e-38a6-4362-910d-516a01711bc0" />
+
+
+Limitations:
+
+* Human error
+* My activity_mins feature only accounts for how many minutes I was active. It does not address what kind of activity I was carrying out.
+* Correlation does not equal causation.
+* My mood could possibly impact how much activity I got rather than vice versa.
+* Unfair distribution of data for all categories. 66% of data was classified as high level activity time while only 9.5% was considered moderate level. Of course, a smaller sample size is far less trustworthy.
+
+In conclusion, my chart shows moderate level of activity time to have the highest average mood rating but due to the small sample size and same median value across all categories, my hypothesis was not supported.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
