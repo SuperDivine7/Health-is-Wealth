@@ -32,6 +32,14 @@ Is there a relationship between hours of sleep and weight?
 
 Here are some pictures of me collecting my data:
 
+<img width="1284" height="2321" alt="IMG_6460" src="https://github.com/user-attachments/assets/b7e99dfc-52b4-4803-8526-153569abe812" />
+<img width="3023" height="3932" alt="IMG_6866" src="https://github.com/user-attachments/assets/30522f2f-3abb-4d78-939b-66c706467dcc" />
+<img width="1284" height="1388" alt="IMG_6864" src="https://github.com/user-attachments/assets/f984e92d-b46c-4510-915d-0147449e821a" />
+<img width="3024" height="4032" alt="IMG_6824" src="https://github.com/user-attachments/assets/374252b4-ea2e-4c79-a21a-7690bdb6f65b" />
+<img width="642" height="1389" alt="20261202_220243062_iOS" src="https://github.com/user-attachments/assets/f52cc027-4a58-4456-afea-4904cb2e8cb0" />
+
+
+
 
 #### Reflections
 
@@ -121,7 +129,15 @@ In conclusion, sleep duration alone is not a strong indicator of daily body weig
 
 ## Interface
 
-I used Tkinter to create a functional interface for my data. 
+I used Tkinter to create a functional interface for my data. I chose to use a GUI so I could make more design choices. This also allowed me to re-purpose the code I had previously utilised before. 
+
+* Main Interface
+* Scatter Plot Creation
+* Grouped Analysis Function
+
+
+
+
 
 
 <img width="1895" height="893" alt="Screenshot 2026-12-02 203601" src="https://github.com/user-attachments/assets/66064f2f-44f5-4de8-b17d-18d650aee8e3" />
