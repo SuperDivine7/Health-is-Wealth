@@ -134,15 +134,13 @@ I used Tkinter to create a functional interface for my data. I chose to use a GU
 * Main Interface
 * Scatter Plot Creation
 * Grouped Analysis Function
+* Data Input Interface that allows you to record new data from the application.
 
-
-
-
-
-
+  
 <img width="900" alt="Screenshot 2026-12-02 203601" src="https://github.com/user-attachments/assets/66064f2f-44f5-4de8-b17d-18d650aee8e3" />
 <img width="900" alt="Screenshot 2026-12-02 203511" src="https://github.com/user-attachments/assets/77b533eb-6d16-48b2-afad-95c9db4179d4" />
 <img width="900" alt="Screenshot 2026-12-02 203237" src="https://github.com/user-attachments/assets/682e407f-79ac-47e3-94f8-9474a80bbd2c" />
+<img width="900" alt="Screenshot 2026-12-02 232610" src="https://github.com/user-attachments/assets/73a3ba75-e964-4b94-bc6a-c02c3ace5c9c" />
 
 
 
